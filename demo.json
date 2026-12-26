@@ -1,0 +1,6 @@
+[
+  {"id":"tiles","start":480,"end":780,"value":90},
+  {"id":"cups","start":480,"end":600,"value":55},
+  {"id":"bowls","start":600,"end":780,"value":60},
+  {"id":"glaze","start":780,"end":900,"value":30}
+]
